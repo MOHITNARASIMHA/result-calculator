@@ -1,0 +1,5 @@
+sub1 = float(input("Enter Marks for Subject 1: "))
+sub2 = float(input("Enter Marks for Subject 2: "))
+sub3 = float(input("Enter Marks for Subject 3: "))
+sub4 = float(input("Enter Marks for Subject 4: "))
+sub5 = float(input("Enter Marks for Subject 5: "))
